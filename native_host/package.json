@@ -1,0 +1,10 @@
+{
+  "name": "password-manager-native-host",
+  "version": "1.0.0",
+  "description": "Native messaging host for password manager",
+  "type": "module",
+  "main": "native_host.js",
+  "dependencies": {
+    "keytar": "^7.9.0"
+  }
+}

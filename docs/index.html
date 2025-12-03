@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Manager Rust Electron - Secure, Local-First Password Management</title>
+    <style>
+        :root {
+            --primary: #f97316;
+            --dark: #1e293b;
+            --light: #f8fafc;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--dark);
+            color: var(--light);
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        header {
+            padding: 40px 0;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+            background: linear-gradient(to right, #f97316, #fb923c);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 60px 0;
+        }
+
+        .hero p {
+            font-size: 1.25rem;
+            color: #94a3b8;
+            max-width: 600px;
+            margin: 0 auto 30px;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--primary);
+            color: white;
+            padding: 12px 30px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: transform 0.2s;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            padding: 60px 0;
+        }
+
+        .feature-card {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 30px;
+            border-radius: 12px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .feature-card h3 {
+            color: var(--primary);
+            margin-top: 0;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px 0;
+            color: #64748b;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>Password Manager Rust Electron</h1>
+            <p>Your secrets, securely stored on your device.</p>
+        </header>
+
+        <section class="hero">
+            <p>A modern, local-first password manager built with Rust and Electron. Experience military-grade encryption
+                without the cloud.</p>
+            <a href="https://github.com/hou-12/passwordManager-rust-electron/releases" class="btn">Download for Free</a>
+        </section>
+
+        <section class="features">
+            <div class="feature-card">
+                <h3>🔒 Local-First Security</h3>
+                <p>Your data never leaves your device. Encrypted with AES-256-GCM and Argon2id for maximum protection.
+                </p>
+            </div>
+            <div class="feature-card">
+                <h3>🚀 Blazing Fast</h3>
+                <p>Powered by a Rust backend for instant startup times and low memory usage.</p>
+            </div>
+            <div class="feature-card">
+                <h3>🌐 Browser Integration</h3>
+                <p>Seamlessly autofill passwords with our Chrome and Firefox extensions using secure Native Messaging.
+                </p>
+            </div>
+        </section>
+
+        <footer>
+            <p>&copy; 2025 Password Manager Rust Electron. Open Source under MIT License.</p>
+        </footer>
+    </div>
+</body>
+
+</html>

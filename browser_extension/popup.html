@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Manager</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            width: 300px;
+            padding: 10px;
+        }
+
+        .container {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        button {
+            background-color: #4285f4;
+            color: white;
+            border: none;
+            padding: 8px 12px;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #3367d6;
+        }
+
+        .status {
+            margin-bottom: 10px;
+            padding: 8px;
+            border-radius: 4px;
+        }
+
+        .locked {
+            background-color: #fce8e6;
+            color: #c53929;
+        }
+
+        .unlocked {
+            background-color: #e6f4ea;
+            color: #137333;
+        }
+
+        #pending-section {
+            margin-top: 15px;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            background-color: #f9f9f9;
+        }
+
+        #pending-section h3 {
+            margin: 0 0 10px 0;
+            font-size: 14px;
+            color: #333;
+        }
+
+        .credential-info {
+            margin-bottom: 10px;
+            font-size: 12px;
+        }
+
+        .credential-info div {
+            margin: 5px 0;
+            word-wrap: break-word;
+        }
+
+        .credential-info strong {
+            color: #666;
+        }
+
+        .button-group {
+            display: flex;
+            gap: 8px;
+        }
+
+        .btn-save {
+            background-color: #34a853;
+            flex: 1;
+        }
+
+        .btn-save:hover {
+            background-color: #2d8e47;
+        }
+
+        .btn-dismiss {
+            background-color: #ea4335;
+            flex: 1;
+        }
+
+        .btn-dismiss:hover {
+            background-color: #c5392b;
+        }
+
+        button:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h2>Password Manager</h2>
+        <div id="status-display" class="status locked">Vault status: Loading...</div>
+
+        <button id="unlock-btn">Unlock Vault</button>
+        <button id="minimize-btn">Minimize Vault</button>
+
+        <!-- Pending Credentials Section -->
+        <div id="pending-section" style="display: none;">
+            <h3>💾 Save Password?</h3>
+            <div class="credential-info">
+                <div><strong>Website:</strong> <span id="pending-url"></span></div>
+                <div><strong>Username:</strong> <span id="pending-username"></span></div>
+            </div>
+            <div class="button-group">
+                <button id="save-btn" class="btn-save">Save</button>
+                <button id="dismiss-btn" class="btn-dismiss">Dismiss</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+
+</html>
